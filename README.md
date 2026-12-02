@@ -82,9 +82,9 @@ September 2021 – September 2023 | Brazil
 - Participation in agile software development teams
   using Scrum.
 
-### Philosophy Teacher
+### Secondary School Philosophy Teacher
 
-**São Paulo State Department of Education***
+**São Paulo State Department of Education**
 
 2007 – 2021 | São Paulo, Brazil
 
