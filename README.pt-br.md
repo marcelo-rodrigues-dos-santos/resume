@@ -37,7 +37,7 @@ Analista de Sistemas e Desenvolvedor de Software, bacharel em Sistemas de Inform
 
 Experiência profissional em desenvolvimento front-end e back-end, sistemas corporativos, manutenção de software, testes automatizados, bancos de dados relacionais e metodologias ágeis de desenvolvimento.
 
-Aproximadamente 14 anos de experiência como Professor de Filosofia na rede pública estadual de São Paulo, com sólida formação acadêmica em Lógica Formal, Filosofia da Linguagem, Epistemologia, pensamento crítico e avaliação educacional.
+Aproximadamente 14 anos de experiência como professor de Filosofia na rede pública estadual de São Paulo, com sólida formação acadêmica em Lógica Formal, Filosofia da Linguagem, Epistemologia, pensamento crítico e avaliação educacional.
 
 Perfil profissional interdisciplinar que combina engenharia de software, raciocínio lógico, pensamento analítico, educação e familiaridade prática com ferramentas de inteligência artificial generativa.
 
@@ -45,7 +45,7 @@ Perfil profissional interdisciplinar que combina engenharia de software, racioc�
 
 ## Experiência profissional
 
-### Analista — Desenvolvimento de Sistemas
+### Analista de Sistemas — Desenvolvimento de Software
 
 **SERPRO — Serviço Federal de Processamento de Dados**
 
@@ -65,7 +65,7 @@ Setembro de 2021 – Setembro de 2023 | Brasil
 
 ### Professor de Filosofia
 
-**Secretaria da Educação do Estado de São Paulo**
+**Rede pública estadual de ensino de São Paulo**
 
 2007 – 2021 | São Paulo, Brasil
 
