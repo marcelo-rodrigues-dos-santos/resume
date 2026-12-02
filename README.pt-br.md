@@ -37,7 +37,7 @@ Analista de Sistemas e Desenvolvedor de Software, bacharel em Sistemas de Inform
 
 Experiência profissional em desenvolvimento front-end e back-end, sistemas corporativos, manutenção de software, testes automatizados, bancos de dados relacionais e metodologias ágeis de desenvolvimento.
 
-Aproximadamente 14 anos de experiência como professor de Filosofia na rede pública estadual de São Paulo, com sólida formação acadêmica em Lógica Formal, Filosofia da Linguagem, Epistemologia, pensamento crítico e avaliação educacional.
+Aproximadamente 14 anos de experiência como Professor de Filosofia na rede pública estadual de São Paulo, com sólida formação acadêmica em Lógica Formal, Filosofia da Linguagem, Epistemologia, pensamento crítico e avaliação educacional.
 
 Perfil profissional interdisciplinar que combina engenharia de software, raciocínio lógico, pensamento analítico, educação e familiaridade prática com ferramentas de inteligência artificial generativa.
 
