@@ -44,7 +44,7 @@ automated testing, relational databases, and agile
 development methodologies.
 
 Approximately 14 years of experience as a Philosophy
-teacher in the public education system of São Paulo State,
+Teacher in the public education system of São Paulo State,
 with a strong academic background in Formal Logic,
 Philosophy of Language, Epistemology, critical thinking,
 and educational assessment.
@@ -58,7 +58,7 @@ generative artificial intelligence tools.
 
 ## Professional Experience
 
-### Systems Analyst — Software Development
+### Analyst — Systems Development
 
 **SERPRO — Federal Data Processing Service**
 
