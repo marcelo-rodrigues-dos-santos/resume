@@ -11,6 +11,12 @@ Analista de Sistemas com experiência front-end e back-end, com foco em programa
 Bacharelado em **Sistemas de Informação**<br>
 Universidade Federal de São Carlos - UFSCar<br>
 (2013 a 2018)<br>
+Licenciatura em **Filosofia**<br>
+Universidade Estadual Paulista - Unesp<br>
+(2006)<br>
+Bacharelado em **Filosofia**<br>
+Universidade Estadual Paulista - Unesp<br>
+(2002 a 2005)<br>
 
 ### Experiência
 Analista: Desenvolvedor de Sistemas<br>
