@@ -8,6 +8,7 @@ Software Engineering · Artificial Intelligence · Logic & Reasoning
 
 Marília, São Paulo, Brazil
 
+[![Lattes](https://img.shields.io/badge/Lattes-CNPq-005A9C?style=flat-square)](https://lattes.cnpq.br/7047203278383091) <br><br>
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcelo-rodrigues-dos-santos-759135b7/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/marcelo-rodrigues-dos-santos)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:marcelorodrigues.ufscar@gmail.com)
