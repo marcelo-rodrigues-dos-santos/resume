@@ -64,9 +64,9 @@ Setembro de 2021 – Setembro de 2023 | Brasil
 - Controle de versão de código-fonte com Git e GitLab.
 - Participação em equipes de desenvolvimento ágil utilizando Scrum.
 
-### Professor de Filosofia
+### Professor de Educação Básica II - Filosofia
 
-**Rede pública estadual de ensino de São Paulo**
+**Secretaria da Educação do Estado de São Paulo**
 
 2007 – 2021 | São Paulo, Brasil
 
