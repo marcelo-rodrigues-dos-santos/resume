@@ -65,7 +65,7 @@ Setembro de 2021 – Setembro de 2023 | Brasil
 
 ### Professor de Filosofia
 
-**Rede pública estadual de ensino de São Paulo**
+**Secretaria da Educação do Estado de São Paulo**
 
 2007 – 2021 | São Paulo, Brasil
 
