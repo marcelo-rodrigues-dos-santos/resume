@@ -84,7 +84,7 @@ September 2021 – September 2023 | Brazil
 
 ### Philosophy Teacher
 
-**São Paulo State Public Education System**
+**São Paulo State Department of Education***
 
 2007 – 2021 | São Paulo, Brazil
 
