@@ -45,7 +45,7 @@ Perfil profissional interdisciplinar que combina engenharia de software, racioc�
 
 ## Experiência profissional
 
-### Analista de Sistemas — Desenvolvimento de Software
+### Analista — Desenvolvimento de Sistemas
 
 **SERPRO — Serviço Federal de Processamento de Dados**
 
